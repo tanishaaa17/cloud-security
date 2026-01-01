@@ -1,0 +1,13 @@
+[
+  {
+    "timestamp": "2026-01-01T12:24:33.079281",
+    "source_ip": "10.0.0.235",
+    "destination_ip": "10.0.0.1",
+    "port": 443,
+    "endpoint": "/reports/lab",
+    "method": "GET",
+    "packet_size": 2202,
+    "status_code": 201,
+    "is_anomaly": false,
+    "label": "normal",
+    "_id": 
